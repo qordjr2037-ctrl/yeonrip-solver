@@ -14,7 +14,7 @@
       <input type="hidden" name="unit" value="연립방정식"><input type="hidden" name="problem" value="2x + 3y = 12, x - y = 1 연립방정식 풀이 검산"><input type="hidden" name="work" value="대입법/가감법 이항 과정에서 부호 실수 교정 및 유사 변형 문제 요청">
       <input type="hidden" name="lang" value="ko">
       <input type="hidden" name="consent" value="on">
-      <input type="hidden" name="website" value="">
+      <input type="hidden" name="website" value="" autocomplete="off" tabindex="-1">
       <input type="hidden" name="utm_source" value="gh-yeonrip">
       <input type="email" name="email" placeholder="이메일 (선택 · 사본 수령용)" style="padding:6px 9px;border-radius:6px;border:1px solid #93c5fd;font-size:12px;min-width:170px;color:#0f172a;">
       <button type="submit" name="plan" value="free" style="background:#22c55e;color:#052e16;font-weight:800;border:none;border-radius:6px;padding:6px 11px;cursor:pointer;font-size:12px;">무료 1클릭 오답첨삭 (5초)</button>
@@ -31,7 +31,7 @@
   <div style="font-weight:800;font-size:15px;margin-bottom:6px;">⚡ 방금 푼 연립방정식, 5초 자동 오답 첨삭 &amp; 쌍둥이 변형문제 받기</div>
   <div style="font-size:13px;color:#dbeafe;margin-bottom:10px;">위 두 식이 자동 연동됩니다. 부호 실수 포인트 교정 + 시험 직전 쌍둥이 변형 3문제를 이메일 없이 5초 만에 바로 확인하세요.</div>
   <form novalidate id="cs-r35-yr-form" method="post" action="https://4eok.185.8.106.224.sslip.io/h/M112/order" target="_blank" style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0;">
-    <input type="hidden" name="website" value="">
+    <input type="hidden" name="website" value="" autocomplete="off" tabindex="-1">
     <input type="hidden" name="consent" value="on">
     <input type="hidden" name="lang" value="ko">
     <input type="hidden" name="utm_source" value="gh-yeonrip-result">
@@ -202,6 +202,32 @@ if(e1)e1.addEventListener('input',sync);if(e2)e2.addEventListener('input',sync);
     window.open('https://4eok.185.8.106.224.sslip.io/h/' + hyp + '?utm_source=' + src + '&utm_medium=result-1tap', '_blank');
     return false;
   };
+})();
+</script>
+<script data-cs-r49-hp-guard="1">
+(function(){
+  if (window.__csR49HpGuard) return;
+  window.__csR49HpGuard = true;
+  function clearHp(root){
+    if (navigator.webdriver) return;
+    var list = (root || document).querySelectorAll('input[name="website"]');
+    for (var i = 0; i < list.length; i++) {
+      var hp = list[i];
+      if (hp.type !== 'hidden') hp.type = 'hidden';
+      hp.setAttribute('autocomplete', 'off');
+      hp.setAttribute('tabindex', '-1');
+      hp.value = '';
+    }
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', function(){ clearHp(document); });
+  } else {
+    clearHp(document);
+  }
+  document.addEventListener('submit', function(e){
+    if (navigator.webdriver) return;
+    clearHp(e.target || document);
+  }, true);
 })();
 </script>
 </body></html>
